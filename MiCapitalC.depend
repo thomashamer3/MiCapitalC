@@ -1,0 +1,489 @@
+# depslib dependency file v1.0
+1796310675 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\main.c
+	"src/database/db.h"
+	"src/modules/modules.h"
+	"src/services/account_service.h"
+	"src/services/backup_service.h"
+	"src/utils/console.h"
+	"src/utils/util.h"
+	<stdio.h>
+	<stdlib.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\sqlite3.c
+	<vxWorks.h>
+	<pthread.h>
+	"mingw.h"
+	"_mingw.h"
+	<stdarg.h>
+	"sqlite_cfg.h"
+	<stdint.h>
+	<inttypes.h>
+	<intrin.h>
+	<cmnintrin.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<stddef.h>
+	<ctype.h>
+	<TargetConditionals.h>
+	<time.h>
+	<sys/sysctl.h>
+	<malloc/malloc.h>
+	<libkern/OSAtomic.h>
+	<malloc.h>
+	<pthread.h>
+	"windows.h"
+	<sys/cygwin.h>
+	<sys/stat.h>
+	<unistd.h>
+	<errno.h>
+	<process.h>
+	<math.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<unistd.h>
+	<sys/time.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<fcntl.h>
+	<sys/ioctl.h>
+	<unistd.h>
+	<sys/time.h>
+	<errno.h>
+	<sys/mman.h>
+	<sys/file.h>
+	<sys/param.h>
+	<semaphore.h>
+	<limits.h>
+	<sys/mount.h>
+	<utime.h>
+	<sys/dcmd_blk.h>
+	<sys/statvfs.h>
+	<dlfcn.h>
+	<Windows.h>
+	<profileapi.h>
+	"tclsqlite.h"
+	"sqlite3rtree.h"
+	<ctype.h>
+	<unicode/utypes.h>
+	<unicode/uregex.h>
+	<unicode/ustring.h>
+	<unicode/ucol.h>
+	<unicode/ubrk.h>
+	<unicode/utf16.h>
+	<sys/uio.h>
+	<math.h>
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\database\db.h
+	"../../sqlite3.h"
+	<stddef.h>
+	<stdint.h>
+
+1796310675 d:\anime\libros\lenguaje c\proyectos\micapitalc\sqlite3.h
+	<stdarg.h>
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\modules.h
+	"../repositories/accounts_repo.h"
+	"../repositories/goals_repo.h"
+	"../repositories/tx_repo.h"
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\accounts_repo.h
+	"../utils/dates.h"
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\utils\dates.h
+	<stdint.h>
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\goals_repo.h
+	"../utils/dates.h"
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\tx_repo.h
+	"../utils/dates.h"
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\account_service.h
+	"../repositories/accounts_repo.h"
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\backup_service.h
+	<stddef.h>
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\utils\console.h
+	"dates.h"
+	<stdint.h>
+	<stdio.h>
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\utils\util.h
+	<stddef.h>
+	<stdint.h>
+	<stdio.h>
+
+1796246905 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\resources\app.rc
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\api\http.c
+	"http.h"
+	"../utils/util.h"
+	<curl/curl.h>
+	<stdlib.h>
+	<string.h>
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\api\http.h
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\api\quotes_api.c
+	"quotes_api.h"
+	"../../third_party/cjson/cJSON.h"
+	"../utils/util.h"
+	"http.h"
+	<math.h>
+	<stdlib.h>
+	<string.h>
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\api\quotes_api.h
+	"../repositories/rates_repo.h"
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\rates_repo.h
+	"../utils/dates.h"
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\third_party\cjson\cjson.h
+	<stddef.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\database\db.c
+	"db.h"
+	"../utils/util.h"
+	<stdarg.h>
+	<stdlib.h>
+	<string.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\database\db_backup.c
+	"db_backup.h"
+	"db.h"
+	"../utils/util.h"
+	<string.h>
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\database\db_backup.h
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\accounts.c
+	"modules.h"
+	"../services/account_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	<ctype.h>
+	<stdlib.h>
+	<string.h>
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\utils\money.h
+	<stdint.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\backups.c
+	"modules.h"
+	"../repositories/misc_repo.h"
+	"../services/backup_service.h"
+	"../utils/console.h"
+	<stdlib.h>
+	<string.h>
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\misc_repo.h
+	"../utils/dates.h"
+	<stddef.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\dashboard.c
+	"modules.h"
+	"../services/account_service.h"
+	"../services/goals_service.h"
+	"../services/stats_service.h"
+	"../services/yield_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	<stdlib.h>
+	<string.h>
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\goals_service.h
+	"../repositories/goals_repo.h"
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\stats_service.h
+	"../utils/dates.h"
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\yield_service.h
+	"../repositories/accounts_repo.h"
+
+1796310675 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\goals.c
+	"modules.h"
+	"../services/account_service.h"
+	"../services/goals_service.h"
+	"../services/planning_service.h"
+	"../services/stats_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	<ctype.h>
+	<stdlib.h>
+	<string.h>
+
+1796310676 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\planning_service.h
+	"../repositories/misc_repo.h"
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\incomes.c
+	"modules.h"
+	"../services/tx_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	<stdlib.h>
+	<string.h>
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\tx_service.h
+	"../repositories/tx_repo.h"
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\movements.c
+	"modules.h"
+	"../services/account_service.h"
+	"../services/tx_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	<stdlib.h>
+	<string.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\planning.c
+	"modules.h"
+	"../repositories/misc_repo.h"
+	"../services/account_service.h"
+	"../services/planning_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	<stdlib.h>
+	<string.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\projections.c
+	"modules.h"
+	"../services/account_service.h"
+	"../services/projection_service.h"
+	"../services/stats_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\projection_service.h
+	<stdint.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\quotes.c
+	"modules.h"
+	"../repositories/misc_repo.h"
+	"../repositories/rates_repo.h"
+	"../services/quotes_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	<ctype.h>
+	<stdlib.h>
+	<string.h>
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\quotes_service.h
+	"../repositories/rates_repo.h"
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\shared.c
+	"modules.h"
+	"../services/account_service.h"
+	"../services/goals_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	<stdlib.h>
+	<string.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\stats.c
+	"modules.h"
+	"../services/account_service.h"
+	"../services/stats_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	<stdlib.h>
+	<string.h>
+
+1796310675 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\modules\yields.c
+	"modules.h"
+	"../repositories/rates_repo.h"
+	"../services/account_service.h"
+	"../services/stats_service.h"
+	"../services/tx_service.h"
+	"../services/yield_service.h"
+	"../utils/console.h"
+	"../utils/money.h"
+	<stdlib.h>
+	<string.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\accounts_repo.c
+	"accounts_repo.h"
+	"../database/db.h"
+	"../utils/util.h"
+	<stdlib.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\export_repo.c
+	"export_repo.h"
+	"../database/db.h"
+	"../utils/util.h"
+
+1796310677 d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\export_repo.h
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\goals_repo.c
+	"goals_repo.h"
+	"../database/db.h"
+	"../utils/util.h"
+	<stdlib.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\misc_repo.c
+	"misc_repo.h"
+	"../database/db.h"
+	"../utils/util.h"
+	<stdlib.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\rates_repo.c
+	"rates_repo.h"
+	"../database/db.h"
+	"../utils/util.h"
+	<stdlib.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\repositories\tx_repo.c
+	"tx_repo.h"
+	"../database/db.h"
+	"../utils/util.h"
+	<stdlib.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\account_service.c
+	"account_service.h"
+	"../database/db.h"
+	"../repositories/misc_repo.h"
+	"../repositories/rates_repo.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	<stdlib.h>
+	<string.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\backup_service.c
+	"backup_service.h"
+	"../../third_party/cjson/cJSON.h"
+	"../database/db.h"
+	"../database/db_backup.h"
+	"../repositories/export_repo.h"
+	"../repositories/misc_repo.h"
+	"../repositories/tx_repo.h"
+	"../utils/util.h"
+	<stdlib.h>
+	<string.h>
+	<sys/stat.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\goals_service.c
+	"goals_service.h"
+	"../database/db.h"
+	"../repositories/accounts_repo.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	"account_service.h"
+	"tx_service.h"
+	<string.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\planning_service.c
+	"planning_service.h"
+	"../database/db.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	"account_service.h"
+	"goals_service.h"
+	"stats_service.h"
+	<stdlib.h>
+	<string.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\projection_service.c
+	"projection_service.h"
+	"../repositories/rates_repo.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	"account_service.h"
+	"yield_service.h"
+	<math.h>
+	<stdlib.h>
+	<string.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\quotes_service.c
+	"quotes_service.h"
+	"../api/quotes_api.h"
+	"../database/db.h"
+	"../utils/util.h"
+	"account_service.h"
+	<stdlib.h>
+	<string.h>
+
+1796310675 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\stats_service.c
+	"stats_service.h"
+	"../repositories/rates_repo.h"
+	"../repositories/tx_repo.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	"account_service.h"
+	<math.h>
+	<stdlib.h>
+	<string.h>
+
+1796310675 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\tx_service.c
+	"tx_service.h"
+	"../database/db.h"
+	"../repositories/accounts_repo.h"
+	"../repositories/goals_repo.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	"goals_service.h"
+	<stdlib.h>
+	<string.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\services\yield_service.c
+	"yield_service.h"
+	"../repositories/rates_repo.h"
+	"../repositories/tx_repo.h"
+	"../utils/money.h"
+	"../utils/util.h"
+	"account_service.h"
+	<math.h>
+	<string.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\utils\console.c
+	"console.h"
+	"money.h"
+	"util.h"
+	<stdarg.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	<io.h>
+	<unistd.h>
+
+1796310676 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\utils\dates.c
+	"dates.h"
+	"util.h"
+	<ctype.h>
+	<string.h>
+	<time.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\utils\money.c
+	"money.h"
+	"util.h"
+	<ctype.h>
+	<inttypes.h>
+	<stdlib.h>
+	<string.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\src\utils\util.c
+	"util.h"
+	<stdarg.h>
+	<stdlib.h>
+	<string.h>
+	<direct.h>
+	<sys/stat.h>
+
+1796310677 source:d:\anime\libros\lenguaje c\proyectos\micapitalc\third_party\cjson\cjson.c
+	<string.h>
+	<stdio.h>
+	<math.h>
+	<stdlib.h>
+	<limits.h>
+	<ctype.h>
+	<float.h>
+	<locale.h>
+	"cJSON.h"
+

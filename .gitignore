@@ -1,0 +1,16 @@
+# Compilación
+bin/
+obj/
+build/
+*.exe
+*.o
+*.layout
+
+# Datos personales
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Estado local de herramientas
+.codegraph/
